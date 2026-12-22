@@ -1,0 +1,6 @@
+{
+  "name": "The Lost Treasure: A Treasure Hunt Adventure",
+  "description": "A playable adventure, exploration, and puzzle-solving game across tropical coves, ancient forests, glowing crystal caves, forgotten temples, and a legendary golden vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
